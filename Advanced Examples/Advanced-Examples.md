@@ -10,7 +10,7 @@ The terminal window size should be set to a **minimum** of 80 columns and 24 row
 <br/>
 
 ## Custom Tuples
-While the default [Tuple](Tuple-Class) class is versatile, it does not necessarily promote understanding of the domain its being used under. Developing more advanced programs than illustrated by the provided examples in sections [Basic Examples](basic-examples) and [Networked Examples](networked-examples), it often usefull to create domain objects that relate to the domain more clearly. In dotSpace, it is possible to create custom Tuple's that allows one to wrap the required properties of a tuple as domain properties. Please see section [ITupleFactory](ITupleFactory-Interface) for an example.
+While the default [Tuple](https://github.com/pSpaces/dotSpace/wiki/Tuple-Class) class is versatile, it does not necessarily promote understanding of the domain its being used under. Developing more advanced programs than illustrated by the provided examples in sections [Basic Examples](basic-examples) and [Networked Examples](networked-examples), it often usefull to create domain objects that relate to the domain more clearly. In dotSpace, it is possible to create custom Tuple's that allows one to wrap the required properties of a tuple as domain properties. Please see section [ITupleFactory](https://github.com/pSpaces/dotSpace/wiki/ITupleFactory-Interface) for an example.
 
 <br/>
 
