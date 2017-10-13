@@ -50,7 +50,7 @@ will show a similar view of the following:
 #### Domain objects
 The program(s) uses a class library [Pong](https://github.com/pSpaces/dotSpace-Examples/tree/master/Pong) containing multiple classes:
 * [AIPlayer](https://github.com/pSpaces/dotSpace-Examples/blob/master/Pong/AIPlayer.cs), is the AI player controlling the pad.
-* [EntityFactory](https://github.com/pSpaces/dotSpace-Examples/blob/master/Pong/EntityFactory.cs), creates custom tuples based on the entity type. See the example in [ITupleFactory](ITupleFactory-Interface).
+* [EntityFactory](https://github.com/pSpaces/dotSpace-Examples/blob/master/Pong/EntityFactory.cs), creates custom tuples based on the entity type. See the example in [ITupleFactory](https://github.com/pSpaces/dotSpace/wiki/ITupleFactory-Interface).
 * [EntityType](https://github.com/pSpaces/dotSpace-Examples/blob/master/Pong/EntityType.cs) is a definition of tuple types.
 * [PongController](https://github.com/pSpaces/dotSpace-Examples/blob/master/Pong/PongController.cs), is the agent controlling the pong movement, and trajectory calculations.
 * [PlayerInfo](https://github.com/pSpaces/dotSpace-Examples/blob/master/Pong/PlayerInfo.cs), [Position](https://github.com/pSpaces/dotSpace-Examples/blob/master/Pong/Position.cs), [Pong](https://github.com/pSpaces/dotSpace-Examples/blob/master/Pong/Pong.cs), are custom tuples.
@@ -107,7 +107,7 @@ The program(s) uses a class library [Lifeforms](https://github.com/pSpaces/dotSp
 * [LifeformDispatcher](https://github.com/pSpaces/dotSpace-Examples/blob/master/Lifeforms/LifeformDispatcher.cs), creates new offspring when lifeforms mate.
 * [FoodDispenser](https://github.com/pSpaces/dotSpace-Examples/blob/master/Lifeforms/FoodDispenser.cs), creates new food when a given food item has been fully eaten, or spoil.
 * [Lifeform](https://github.com/pSpaces/dotSpace-Examples/blob/master/Lifeforms/Lifeform.cs), governs AI of a given lifeform.
-* [EntityFactory](https://github.com/pSpaces/dotSpace-Examples/blob/master/Lifeforms/EntityFactory.cs), creates custom tuples based on the entity type. See the example in [ITupleFactory](ITupleFactory-Interface).
+* [EntityFactory](https://github.com/pSpaces/dotSpace-Examples/blob/master/Lifeforms/EntityFactory.cs), creates custom tuples based on the entity type. See the example in [ITupleFactory](https://github.com/pSpaces/dotSpace/wiki/ITupleFactory-Interface).
 * [Food](https://github.com/pSpaces/dotSpace-Examples/blob/master/Lifeforms/Food.cs), [LifeformStats](https://github.com/pSpaces/dotSpace-Examples/blob/master/Lifeforms/LifeformStats.cs), [Position](https://github.com/pSpaces/dotSpace-Examples/blob/master/Lifeforms/Position.cs), and [SpawnLifeform](https://github.com/pSpaces/dotSpace-Examples/blob/master/Lifeforms/SpawnLifeform.cs) are custom tuples.
 * [EntityType](https://github.com/pSpaces/dotSpace-Examples/blob/master/Lifeforms/EntityType.cs) is a definition of tuple types.
 
