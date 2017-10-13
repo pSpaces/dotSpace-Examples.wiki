@@ -7,8 +7,8 @@ Please note that the compiled versions might not run using mono, and running on 
 <br/>
 
 ## Example5 - Hello
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example5) show how to setup a networked application using a [SpaceRepository](https://github.com/pSpaces/dotSpace/wiki/SpaceRepository-Class) and a [RemoteSpace](https://github.com/pSpaces/dotSpace/wiki/RemoteSpace-Class). The agent then obtains access to the space through a connection.
-<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example5/Program.cs), while the [Student.cs](https://github.com/pSpaces/dotSpace/blob/master/Example5/Student.cs) is the agent accessing the shared resource.
+This [Example](https://github.com/pSpaces/dotSpace-Examples/tree/master/Example5) show how to setup a networked application using a [SpaceRepository](https://github.com/pSpaces/dotSpace/wiki/SpaceRepository-Class) and a [RemoteSpace](https://github.com/pSpaces/dotSpace/wiki/RemoteSpace-Class). The agent then obtains access to the space through a connection.
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example5/Program.cs), while the [Student.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example5/Student.cs) is the agent accessing the shared resource.
 
 #### Syntax
 * Using .NET type the following in the command line: *Example5.exe \<param>*.
@@ -30,8 +30,8 @@ Turing, you are attending course 02148
 <br/>
 
 ## Example6 - Dining Philosophers
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example6) show how to implement a solution to the [Dining philosophers problem](https://en.wikipedia.org/wiki/Dining_philosophers_problem).
-<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example6/Program.cs), while the [Philosopher.cs](https://github.com/pSpaces/dotSpace/blob/master/Example6/Philosopher.cs) is the philosophers/agents struggling to eat the spaghetti only using their forks. In this example, the agents are struggling to obtain access to the shared resources over a persistent tcp connection. All agents share the same connection in this example.
+This [Example](https://github.com/pSpaces/dotSpace-Examples/tree/master/Example6) show how to implement a solution to the [Dining philosophers problem](https://en.wikipedia.org/wiki/Dining_philosophers_problem).
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example6/Program.cs), while the [Philosopher.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example6/Philosopher.cs) is the philosophers/agents struggling to eat the spaghetti only using their forks. In this example, the agents are struggling to obtain access to the shared resources over a persistent tcp connection. All agents share the same connection in this example.
 
 #### Syntax
 * Using .NET type the following in the command line: *Example6.exe \<param>*.
@@ -83,8 +83,8 @@ Done eating: 4
 <br/>
 
 ## Example7 - Ping Pong
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example7) shows how to pass a tuple back and forth between two agents. In this case the tuple holds the string value "ping" or "pong" and the number of times the tuple has been exchanged.
-<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example7/Program.cs), while the [PingPong.cs](https://github.com/pSpaces/dotSpace/blob/master/Example7/PingPong.cs) is the agent passing the message back and forth. In this example the agents do not share the same tcp connection, but have an individual persistent tcp connection.
+This [Example](https://github.com/pSpaces/dotSpace-Examples/tree/master/Example7) shows how to pass a tuple back and forth between two agents. In this case the tuple holds the string value "ping" or "pong" and the number of times the tuple has been exchanged.
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example7/Program.cs), while the [PingPong.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example7/PingPong.cs) is the agent passing the message back and forth. In this example the agents do not share the same tcp connection, but have an individual persistent tcp connection.
 
 #### Syntax
 * Using .NET type the following in the command line: *Example7.exe*.
@@ -117,9 +117,9 @@ will give the following output:
 ```
 
 ## Example8 - Producer Consumer
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example8) show how to implement a networked producer and consumer agent.
-<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/Program.cs).forth.
-The program implements one producer agent in [Producer.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/Producer.cs), and three types of consumer agents in [Food.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/FoodConsumer.cs), [Drug.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/DrugConsumer.cs) and [Any.cs](https://github.com/pSpaces/dotSpace/blob/master/Example8/AnyConsumer.cs). All the agents in this example share the same [RemoteSpace](https://github.com/pSpaces/dotSpace/wiki/RemoteSpace-Class), but connections are created for each request. See [ConnectionMode](https://github.com/pSpaces/dotSpace/wiki/ConnectionMode-Enum) for a description of the different connections modes.
+This [Example](https://github.com/pSpaces/dotSpace-Examples/tree/master/Example8) show how to implement a networked producer and consumer agent.
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example8/Program.cs).forth.
+The program implements one producer agent in [Producer.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example8/Producer.cs), and three types of consumer agents in [Food.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example8/FoodConsumer.cs), [Drug.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example8/DrugConsumer.cs) and [Any.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example8/AnyConsumer.cs). All the agents in this example share the same [RemoteSpace](https://github.com/pSpaces/dotSpace/wiki/RemoteSpace-Class), but connections are created for each request. See [ConnectionMode](https://github.com/pSpaces/dotSpace/wiki/ConnectionMode-Enum) for a description of the different connections modes.
 
 #### Syntax
 * Using .NET type the following in the command line: *Example8.exe \<param>*.

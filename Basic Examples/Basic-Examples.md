@@ -7,8 +7,8 @@ Please note that the compiled versions might not run using mono, and running on 
 <br/>
 
 ## Example1 - Hello
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example1) shows how to setup a simple application using an agent.
-<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example1/Program.cs), while the [Student.cs](https://github.com/pSpaces/dotSpace/blob/master/Example1/Student.cs) is the agent accessing the shared resource.
+This [Example](https://github.com/pSpaces/dotSpace-Examples/tree/master/Example1) shows how to setup a simple application using an agent.
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example1/Program.cs), while the [Student.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example1/Student.cs) is the agent accessing the shared resource.
 
 #### Syntax
 * Using .NET type the following in the command line: *Example1.exe \<param>*.
@@ -30,8 +30,8 @@ Turing, you are attending course 02148
 <br/>
 
 ## Example2 - Dining Philosophers
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example2) shows how to implement a solution to the [Dining philosophers problem](https://en.wikipedia.org/wiki/Dining_philosophers_problem).
-<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example2/Program.cs), while the [Philosopher.cs](https://github.com/pSpaces/dotSpace/blob/master/Example2/Philosopher.cs) is the philosophers/agents struggling to eat the spaghetti only using their forks.
+This [Example](https://github.com/pSpaces/dotSpace-Examples/tree/master/Example2) shows how to implement a solution to the [Dining philosophers problem](https://en.wikipedia.org/wiki/Dining_philosophers_problem).
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example2/Program.cs), while the [Philosopher.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example2/Philosopher.cs) is the philosophers/agents struggling to eat the spaghetti only using their forks.
 
 #### Syntax
 * Using .NET type the following in the command line: *Example2.exe*.
@@ -80,8 +80,8 @@ Done eating: 4
 <br/>
 
 ## Example3 - Ping Pong
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example3) shows how to pass a tuple back and forth between two agents. In this case the tuple holds the string value "ping" or "pong" and the number of times the tuple has been exchanged.
-<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example3/Program.cs), while the [PingPong.cs](https://github.com/pSpaces/dotSpace/blob/master/Example3/PingPong.cs) is the agent passing the message back and forth.
+This [Example](https://github.com/pSpaces/dotSpace-Examples/tree/master/Example3) shows how to pass a tuple back and forth between two agents. In this case the tuple holds the string value "ping" or "pong" and the number of times the tuple has been exchanged.
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example3/Program.cs), while the [PingPong.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example3/PingPong.cs) is the agent passing the message back and forth.
 
 #### Syntax
 * Using .NET type the following in the command line: *Example3.exe*.
@@ -114,9 +114,9 @@ will give the following output:
 ```
 
 ## Example4 - Producer Consumer
-This [Example](https://github.com/pSpaces/dotSpace/tree/master/Example4) show how to implement a producer and consumer agent.
-<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace/blob/master/Example4/Program.cs).forth.
-The program implements one producer agent in [Producer.cs](https://github.com/pSpaces/dotSpace/blob/master/Example4/Producer.cs), and three types of consumer agents in [Food.cs](https://github.com/pSpaces/dotSpace/blob/master/Example4/FoodConsumer.cs), [Drug.cs](https://github.com/pSpaces/dotSpace/blob/master/Example4/DrugConsumer.cs) and [Any.cs](https://github.com/pSpaces/dotSpace/blob/master/Example4/AnyConsumer.cs).
+This [Example](https://github.com/pSpaces/dotSpace-Examples/tree/master/Example4) show how to implement a producer and consumer agent.
+<br/> The initialization and startup is done in [Main.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example4/Program.cs).forth.
+The program implements one producer agent in [Producer.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example4/Producer.cs), and three types of consumer agents in [Food.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example4/FoodConsumer.cs), [Drug.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example4/DrugConsumer.cs) and [Any.cs](https://github.com/pSpaces/dotSpace-Examples/blob/master/Example4/AnyConsumer.cs).
 
 #### Syntax
 * Using .NET type the following in the command line: *Example4.exe*.
