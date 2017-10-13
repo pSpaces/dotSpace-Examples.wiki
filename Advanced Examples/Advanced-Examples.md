@@ -1,8 +1,8 @@
 This section will contain the three advanced examples.
 
 ## Getting started
-To try the examples you can either download the complete source and recompile them, or download the compiled versions from the following link: <a href="https://github.com/pSpaces/dotSpace/releases">Latest-release</a>.
-However, please note that the compiled versions might not run using mono, and running on Mac or Linux might require additional setup (See below).
+The projecs use the nuget packages. Please update the dotSpace libraries to the latest version.
+Please note that the compiled versions might not run using mono, and running on Mac or Linux might require additional setup (See below).
 
 #### Mac / Linux environment requirements
 The terminal window size should be set to a **minimum** of 80 columns and 24 rows.

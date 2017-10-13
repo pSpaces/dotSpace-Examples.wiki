@@ -1,8 +1,8 @@
 This section will contain some basic examples, covering usage of the tuple space as a local data structure and agents as lightweight processes that access the tuple space as a shared resource.
 
 ## Getting started
-To try the examples you can either download the complete source and recompile them, or download the compiled versions from the following link: <a href="https://github.com/pSpaces/dotSpace/releases">Latest-release</a>.
-However, please note that the compiled versions might not run using mono.
+The projecs use the nuget packages. Please update the dotSpace libraries to the latest version.
+Please note that the compiled versions might not run using mono, and running on Mac or Linux might require additional setup (See below).
 
 <br/>
 
